@@ -1,0 +1,93 @@
+ *{
+    margin:0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.container{
+    width:300px;
+    /* height:300px; */
+    border: 2px solid rgb(178, 174, 174);
+    background-image:url(./assets/project\ image.png) ;
+    background-position: center;
+    background-size: cover;
+    overflow: hidden;
+    border-radius: 5px;
+   
+}
+.scroll{
+    height: 100%;
+    font-size: 15px;
+    backdrop-filter: blur(15px) brightness(90%);
+    color:black;
+    transition:all 1s linear 0s;
+    transform: translateX(100%);
+    padding:10px;
+    
+}
+.container:hover>.scroll{
+    transform: translateX(0px) ;
+    
+}
+.btn{
+     margin: 20px 10px;
+     padding:10px 15px;
+     color: black;
+     background-color:white;
+     border:none;
+     border-radius:5px ;
+     
+}
+.btn:hover{
+    background-color:grey;
+    color:black;
+    transform: scale(1.1);
+}
+.para1{
+    text-align: justify;
+} 
+
+.box{
+    width:300px;
+    height:300px;
+    border: 2px solid rgb(178, 174, 174);
+    background-image: url(./assets/project2.png);
+    background-position: center;
+    background-size: cover;
+    overflow: hidden;
+    border-radius: 5px;
+   
+}
+.text{
+    /* height: 100%; */
+    font-size: 15px;
+    backdrop-filter: blur(15px) brightness(85%);
+    color:black;
+    transition:all 1s linear 0s;
+    transform: translateX(100%);
+    padding:10px;
+    font: 15rem ;
+}
+    
+.box:hover>.text{
+    transform: translateX(0px) ;
+    
+}
+.btn2{
+     margin: 20px 10px;
+     padding:10px 15px;
+     color: white;
+     background-color:beige;
+     border:none;
+     border-radius:5px ;
+     
+}
+.btn2:hover{
+    background-color:grey;
+    color:blue;
+    transform: scale(1.1);
+}
+.para2{
+    text-align: justify;
+} 
+
